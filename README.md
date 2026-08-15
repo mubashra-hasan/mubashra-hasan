@@ -26,7 +26,5 @@ Replace username if needed:
 - https://github-readme-stats.vercel.app/api/top-langs/?username=mubashra-hasan&layout=compact&theme=tokyonight
 - https://streak-stats.demolab.com?user=mubashra-hasan&theme=tokyonight
 
-### Contact
-- mubashra.builds@gmail.com
-- Fiverr: https://www.fiverr.com/thenovaris?public_mode=true
-- Upwork: https://www.upwork.com/freelancers/~01054fd5ef037fa54c?mp_source=share
+
+
